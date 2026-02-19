@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS Intelligent Tutor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>OS Intelligent Tutor</h1>
+            <p>Strict RAG-based Learning Environment</p>
+        </header>
+
+        <section id="input-section">
+            <div class="input-group">
+                <input type="text" id="user-query" placeholder="Ask your Operating Systems question..." />
+                <button id="ask-btn">Start Assessment</button>
+            </div>
+            <div id="loading" class="hidden">Analyzing prerequisites...</div>
+        </section>
+
+        <section id="quiz-section" class="hidden">
+            <div class="quiz-header">
+                <h2>⚠️ Prerequisite Assessment Required</h2>
+                <p>To answer your question, we first need to verify your understanding of: <strong
+                        id="quiz-concept"></strong></p>
+            </div>
+            <div id="quiz-container">
+                <!-- Questions injected here -->
+            </div>
+            <button id="submit-quiz-btn">Submit Quiz</button>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <!-- Dynamic Content -->
+        </section>
+
+        <section id="agent-logs" class="hidden">
+            <h3>🤖 Agent Reasoning & Actions</h3>
+            <div id="logs-container"></div>
+        </section>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

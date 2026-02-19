@@ -1,0 +1,9 @@
+openai
+pypdf
+chromadb
+python-dotenv
+langchain-text-splitters
+sentence-transformers
+flask
+flask-cors
+streamlit
